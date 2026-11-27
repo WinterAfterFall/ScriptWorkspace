@@ -31,7 +31,7 @@ ScriptWorkspace/
 |---|---|---|
 | คืออะไร | สคริปต์ที่เขียนก่อนอัด (หรือระหว่างอัด) | สคริปต์ตามที่พูดจริงในคลิปที่ลงช่องแล้ว |
 | ที่มา | เขียนจากข้อมูลดิบ / ผลซิม | ถอดจากซับของคลิปที่ลงช่อง แล้วตัดเฉพาะช่วงที่พูดซ้ำหรือพูดผิด และแก้คำที่ซับถอดผิด |
-| ชื่อไฟล์ | `<ชื่อ>_Draft.md` | `<ชื่อ> Complete.md` |
+| ชื่อไฟล์ | `<ชื่อ>_Draft.md` | `YYYYMMDD <ชื่อ>.md` (วันที่คลิปลงช่องนำหน้า ไม่ต้องมีคำว่า Complete เพราะอยู่ในโฟลเดอร์ Complete แล้ว) |
 | ท้ายไฟล์ | — | หัวข้อ **"หมายเหตุ (ไม่ได้พูดในคลิป)"** รวมจุดที่ตัวเลขไม่ตรงกัน / ชื่อที่ซับถอดไม่ชัด ให้เช็คกับภาพในคลิป |
 
 ไฟล์ Complete ทุกไฟล์มีบรรทัด `>` บนสุด บอกว่าถอดจากไฟล์ SRT ไหน (ซับทั้งช่องเก็บอยู่ที่ `Downloads/Channel_Subtitles/`)
@@ -40,29 +40,29 @@ ScriptWorkspace/
 
 | ตัวละคร | ไฟล์ |
 |---|---|
-| Cipher | `Cipher_Guide Complete.md` |
-| Phainon | `Phainon_Guide Complete.md` |
-| Saber | `Saber_Guide Complete.md` |
-| Hysilens | `Hysilens_Guide Complete.md` |
-| Sparxie (ฮิบานะ) | `Sparxie_Guide Complete.md` |
-| Silver Wolf Lv.999 | `Silver_Wolf_999_Guide Complete.md` |
-| Evanescia | `Evanescia_Guide Complete.md` |
-| ฮิเมโกะนวดารา | `Himeko_Nova_Guide Complete.md` |
-| Gilgamesh | `Gilgamesh_Guide Complete.md` |
-| Tohsaka Rin | `Tohsaka_Rin_Guide Complete.md` |
-| Robin Summeretto | `Robin_Summeretto_Guide Complete.md` |
-| Aventurine คลื่นสำราญ | `Aventurine_Waveflair_Script Complete.md` |
-| Pearl | `Pearl_Script Complete.md` |
-| Aeon Aha | `Aeon_Aha_Script Complete.md` |
+| Cipher | `20250622 Cipher_Guide.md` |
+| Phainon | `20250707 Phainon_Guide.md` |
+| Saber | `20250722 Saber_Guide.md` |
+| Hysilens | `20250823 Hysilens_Guide.md` |
+| Sparxie (ฮิบานะ) | `20260309 Sparxie_Guide.md` |
+| Silver Wolf Lv.999 | `20260427 Silver_Wolf_999_Guide.md` |
+| Evanescia | `20260518 Evanescia_Guide.md` |
+| ฮิเมโกะนวดารา | `20260717 Himeko_Nova_Guide.md` |
+| Gilgamesh | `20260725 Gilgamesh_Guide.md` |
+| Tohsaka Rin | `20260729 Tohsaka_Rin_Guide.md` |
+| Robin Summeretto | `20260830 Robin_Summeretto_Guide.md` |
+| Aventurine คลื่นสำราญ | `20260917 Aventurine_Waveflair_Guide.md` |
+| Pearl | `20261002 Pearl_Guide.md` |
+| Aeon Aha | `20261114 Aeon_Aha_Guide.md` |
 
 ### Script/Complete/HSR/ — คลิปอื่นๆ (กลไก / เทียบ / คำนวณ)
 
 | คลิป | ไฟล์ |
 |---|---|
-| ช่วงเวลา Aha คืออะไร (กลไก Elation) | `Elation_Mechanic_Script-Complete.md` |
-| จะกด Pearl หรือ Aeon Aha ดี | `Aha VS Pearl Complete.md` |
-| MMR 300 จำเป็นจริงไหม (Pearl กดอัลติใส่ใคร) | `pearlwolf Complete.md` |
-| Extra Eidolon ตัวไหนคุ้มที่สุด | `Affinitive_Eidolon Complete.md` |
+| MMR 300 จำเป็นจริงไหม (Pearl กดอัลติใส่ใคร) | `20261025 MMR300_Pearl_SilverWolf.md` |
+| ช่วงเวลา Aha คืออะไร (กลไก Elation) | `20261029 Elation_Mechanic.md` |
+| จะกด Pearl หรือ Aeon Aha ดี | `20261106 Aha_VS_Pearl.md` |
+| Extra Eidolon ตัวไหนคุ้มที่สุด | `20261127 Affinitive_Eidolon.md` |
 
 ### Script/Draft/
 
