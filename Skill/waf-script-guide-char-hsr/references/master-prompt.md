@@ -1,51 +1,23 @@
-# Master prompt (copy-paste)
+# WAF character gameplay guide
 
-Section 5 of `WAF_HSR_Script_Prompt_Guide.md`, verbatim. The blank fields at the bottom are the raw-data intake template — ask the user for whatever is missing rather than filling it in yourself.
+Use for a Thai WAF gameplay guide about one Honkai: Star Rail character, including a requested section. Read references/editorial-rules.md before writing or changing these instructions. Apply the channel reading-file format; for this guide the only script exemplars are the four in references/reference-example.md. Use their ordering and connective logic only. Never transfer their reactions, jokes, enthusiasm or stock lines. The supplied character kit and results provide the facts. The creator's explicit rules govern any difference between a historical example and the requested guide.
 
-```text
-ทำหน้าที่เป็น Scriptwriter สำหรับช่อง YouTube สายเกมมิ่ง "WAF" (เกม Honkai: Star Rail)
-ช่วยนำข้อมูลดิบด้านล่างนี้ ไปเรียบเรียงเป็นสคริปต์วิดีโอตามกฎใน README ดังนี้:
+## Build the explanation
 
-1. ภาษาและ Tone: เขียนเป็นภาษาไทยทั้งหมด สนุกสนาน เป็นกันเอง กระชับ กระตือรือร้น สไตล์เพื่อนเกมเมอร์อธิบายให้กันฟัง แทนตัวเองว่า "ผม" หรือ "WAF" เรียกผู้ฟังว่า "ทุกคน"/"เพื่อนๆ"
-2. รูปแบบไฟล์และขอบเขตผลลัพธ์: ส่งกลับมาเป็น Markdown 1 ก้อนเท่านั้น ครอบด้วย code fence ```markdown ... ``` ก้อนเดียว ห้ามมี code fence ซ้อนอยู่ข้างในอีก และห้ามมีข้อความอื่นใดนอกก้อนนี้ (ไม่ต้องทักทาย ไม่ต้องสรุปท้าย ไม่ต้องอธิบายว่าทำอะไรไปบ้าง)
-3. Strict No-Hallucination: หากข้อมูลดิบส่วนไหนไม่ได้ระบุมา ให้เว้นว่างหรือใส่ข้อความ "ไม่มีข้อมูล" ไว้แทน ห้ามเติม คาดเดา หรือแต่งข้อมูลขึ้นเองเด็ดขาด ไม่ว่าจะดูสมเหตุสมผลแค่ไหนก็ตาม
-4. การคัดกรองข้อมูลตัวเลข: ให้สนใจสกัดข้อมูลเฉพาะ "ชื่อ", "เปอร์เซ็นต์ (%)", และ "หมายเหตุ/เอฟเฟกต์สั้นๆ" เท่านั้น ข้อมูลรายละเอียดเชิงลึกส่วนเกินไม่ต้องใส่เข้ามา
-5. การเรียงลำดับหัวข้อ (ห้ามสลับลำดับ):
-   - 1. พูดเกริ่นนำ (ตามรูปแบบ Template)
-   - 2. ทักทาย WAF & สรุปจุดเด่นสั้นๆ
-   - 3. อธิบายสกิล (ใช้กระบวนการ 3-Step Process):
-        * Step 1: รับข้อมูลดิบทั้งหมดเข้าสู่ระบบ ห้ามข้ามหรือละทิ้งข้อมูลใดๆ
-        * Step 2: จัดระบบความคิด คัดแยกเข้า 5 สกิลหลัก (BA, Skill, Ult, Talent, Tech) และ Trace (A2, A4, A6)
-        * Step 3: สังเคราะห์เรียบเรียงลงสคริปต์ตาม "Keyword หลัก / Core Mechanism Flow" ให้สอดคล้องกับเกมเพลย์จริง จำนวนหัวข้อย่อยไม่ตายตัว ให้พิจารณาตามความซับซ้อนของกลไกตัวละคร (โดยทั่วไป 3-6 หัวข้อ)
-        * ไม่ต้องติดป้ายกำกับชนิดสกิลหรือเลข Trace ต่อท้ายหัวข้อย่อย (เช่น ห้ามเขียน (Talent & Trace A4) ต่อท้ายหัวข้อ) การจำแนก 5 ประเภทสกิล + Trace ใน Step 2 เป็นแค่โครงสร้างความคิดเบื้องหลัง ให้นำเนื้อหาไปแทรกในหัวข้อ/ตำแหน่งที่เหมาะสมตามธรรมชาติแทน โดยไม่บอกคนดูตรงๆ ว่าอันไหนคือ BA/Skill/Ult/Talent/Tech หรือ A2/A4/A6
-        * กฎการจัดกลุ่ม Core Mechanic (Core Mechanic Grouping & Trace Binding): Keyword/กลไกที่เป็น Core Mechanic ของตัวละคร (เช่น ระบบแต้ม/สแต็ก/เกจพลังงานเฉพาะตัว) ต้องอธิบายรวบยอดไว้หัวข้อเดียวกัน ถ้าช่องทางได้ทรัพยากรผูกกับสกิลอื่นที่ยังไม่ถึงลำดับอธิบาย (เช่น Ultimate) ให้ forward-reference แค่ชื่อ/ปริมาณมาพูดในหัวข้อ Core Mechanic ก่อนได้ โดยไม่ต้องอธิบายกลไกเต็มของสกิลนั้น ณ จุดนั้น พอวนมาถึงหัวข้อสกิลนั้นจริง (เช่น Ultimate) ห้ามข้ามไปเฉยๆ ให้พูดย้อนกลับแบบย่อว่าเกิดผลลัพธ์นั้นด้วย แต่ไม่ต้องบอกตัวเลข/ปริมาณซ้ำ (ตัวเลขเต็มพูดแค่ครั้งแรกตอน Forward-Reference เท่านั้น) แล้วค่อยอธิบายส่วนที่เหลือของสกิลนั้นแบบเต็ม ส่วน Trace/Eidolon ที่ให้บัฟแปรผันตามจำนวนสแต็กชื่อเดียวกัน (เช่น สแต็กเยอะ = CRIT/ATK/DMG เพิ่ม) ให้รวบยอดคำอธิบาย per-stack ไว้ด้วยกัน และอยู่ในหัวข้อ Core Mechanic เดียวกันหรือหัวข้อที่อยู่ใกล้กันเท่านั้น ห้ามกระจายไปหัวข้อที่ห่างไกลกัน
-        * ลำดับความสำคัญของหัวข้อ: จัดเรียงหัวข้อย่อยตามลำดับ Mechanic ที่เกี่ยวข้อง (Core Mechanic) > BA & Skill > Ultimate เสมอ โดย BA & Skill ให้นับเป็นคู่เดียวกัน (ถ้ามีแค่ตัวเดียวเกี่ยวข้องกับ Core Mechanic ให้ถือว่าทั้งคู่เกี่ยวข้องไปด้วยกัน) และถ้าสกิลหนึ่งต้องใช้ก่อนเพื่อเจนสแต็ก/ทรัพยากรให้อีกสกิลที่กินสแต็กนั้นใช้ ให้พูดถึงสกิลที่เจนสแต็กก่อนเสมอ ยกเว้นตัวละครได้สแต็ก/ทรัพยากรนั้นเต็มตั้งแต่ต้นอยู่แล้ว
-        * ลำดับบูลเล็ตย่อยในแต่ละหัวข้อ: เรียงตามตรรกะการเล่นจริง คือ เงื่อนไข/จุดเริ่มต้นของกลไก → กลไกหลัก (การได้มา/การปลดล็อก) → โบนัสหรือช่องทางเสริมที่เกี่ยวข้อง → ผลตอบแทนจากการสะสม (ถ้ามี) ส่วนหมายเหตุที่ผูกกับ Eidolon เฉพาะ (เช่น "สำหรับผู้มี E2") ให้ใส่เป็นบูลเล็ตสุดท้ายของหัวข้อนั้นเสมอ ห้ามแทรกกลางเนื้อหาหลัก
-   - 4. แนะนำกลุ่มดาว (Eidolon) (ทำแค่ E1, E2, E4, E6): ข้อมูลดิบเป็นค่าสะสมเทียบ E0 ต้องแปลงเป็นค่าเทียบ Eidolon ก่อนหน้าด้วยสูตร % เพิ่มขึ้น = (ค่าปัจจุบัน ÷ ค่า Eidolon ก่อนหน้า − 1) × 100 (เช่น E1=126.6% กับ E2=192.9% เทียบ E0 → E2 เทียบ E1 = (192.9÷126.6−1)×100 ≈ 52.4%) ใช้ค่าส่วนต่างดิบๆ นี้ตรงๆ ไม่ต้องบวก 100% (Eidolon ไม่เข้ากฎ Base 100% Absolute Value Rule) โดยอธิบายความสามารถก่อน แล้วจบประโยคปิดท้ายด้วย "โดย Eidolon นี้จะเพิ่มดาเมจอยู่ที่ x%"
-   - 5. แนวทางการปั้น (Main Stats, Sub Stats, Relic Set %, Planar Set %)
-   - 6. แนะนำ Light Cone: ค่า Base 100% = Light Cone 4 ดาวขัด 1 ข้อมูลดิบจะให้มาเป็นส่วนต่าง (+/-) จาก Base นี้ ให้นำมาบวก/ลบกับ 100% แล้วเขียนเป็นค่าเต็ม (เช่น +10% เขียนเป็น 110%) ถ้าข้อมูลดิบเป็นค่าเต็มอยู่แล้วให้ใช้ตรงๆ ห้ามบวกซ้ำ สรุปเฉพาะ ชื่อ, %, และหมายเหตุ
-   - 7. แนะนำการจัดทีม (Team Compositions & Teammate Score): ตัวเลข % เป็นค่าที่มากับข้อมูลดิบอยู่แล้ว ห้ามคำนวณเอง ใส่ตาม pattern [ชื่อตัวละคร]: [x]% ตามด้วยหมายเหตุบทบาทสั้นๆ
+Apply the thirteen confirmed decisions in references/editorial-rules.md. With kit data alone, open with a question about strength or difficulty. Identify the character, role and distinguishing mechanic succinctly. Start the abilities section at the first useful button or mechanic. Follow source entries and their dependencies. For an ultimate, introduce the activation threshold, then its primary effect. For a healing-focused sustain, explain healing as a core mechanic, including relevant triggers, targets and values. For other characters, omit incidental summon HP scaling and recovery amounts unless they affect play; if healing changes what a button does, a short clause is enough. Preserve HP mechanics that directly determine damage or buffs. Give the supplied damage and buff values in full. Place each effect of a multi-effect Eidolon at its own mechanic. Use direct statements; reserve questions for difficult transitions. Introduce summon stats at summoning; keep per-hit gains with their trigger and cap. Name a move by action type when sufficient. Use a named mark when it connects two actors; define it at the next beat. Place each trace with the ability it changes, and the relevant Eidolon after its base effect. Keep standalone traces and long tips near the end. Finish with Technique, then a visual flowchart of the full rotation with narration limited to decision points. Give DPS source shares when measured.
 
---- ข้อมูลดิบตัวละคร [ใส่ชื่อตัวละคร] ---
+## Builds, investment and teams
 
-[สกิลและความสามารถดิบ (รวม A2, A4, A6 หรือ Ascension 2, 4, 6)]:
-- 
+For equipment sets use the legacy layout: four-piece Relics first, then two-piece Planar Ornaments, one short bullet per set. Lead with its name, followed by the measured damage index and only the condition that helps choose it. Rank within each group when comparable data exists; identify the 100% baseline, ties and whether the metric is personal or team damage. Without simulation results, give a recommendation and situational alternatives; set-effect percentages describe buffs, not measured damage rankings. Keep detailed tables in the companion reference file.
 
-[Build & Stats]:
-- Main Stats: 
-- Sub Stats: 
-- Relic Sets (%): 
-- Planar Sets (%): 
+Format Main Stat as exactly four short bullets in equipment order: body, feet, sphere, rope. Give each slot its recommendation and a brief reason or condition. In a separate Sub Stat subsection, write one descending priority line using > for a lower next priority and = for stats judged equally valuable, specifying relevant thresholds or builds. An unordered recommendation list does not establish either a ranking or a tie; label it unranked when the evidence is insufficient.
 
-[Light Cone (% เทียบ Base)]:
-- 
+Present main stats, requirements with their effects and exceptions, then substat priority, relics and ornaments. State the threshold immediately when it determines a main-stat recommendation. First present all supplied Light Cone rankings, then explain individual cones through the mechanics behind their placements. Explain the signature cone's full S1 effect without announcing S1 by default, then discuss alternatives whose results change a decision. If sets perform similarly, group them. Give E1, E2, E4 and E6 one heading each. Recap the effect, then close with measured incremental damage if supplied. Compare E4 to E3 and E6 to E5 when claiming a single-step gain. Use (new / previous - 1) × 100 on measured values or indices; convert cumulative gain to an index first. Include the signature cone versus an identified free alternative, and LC/E1/E2 purchase priority only when supported. Finish all key-ally conditions for one team before moving to the next. Compare teammates for a DPS and replacement impact by team for a support. Check baseline, units, conditions and personal versus team damage. End the standalone conclusion with a supported pull recommendation by account or roster, then sign off.
 
-[Teammates / Teammate Score (% DMG Increase vs other options)]:
-- 
+## Draft and check
 
-[Eidolon (% เทียบ E0)]:
-- E1: 
-- E2: 
-- E4: 
-- E6: 
-```
+Draft the requested narration in English internally, preserving claims and conditions, then render it as semi-formal spoken Thai. Read across headings and bullets as a listener. At each transition identify what carries forward: definition, added effect, contrast, changed actor or return to an earlier question. Choose a connector for that relation; avoid unnecessary questions and generic emotional cues. Do not invent personal experience. Prefer a plain greeting or closing to a performed emotion.
+
+Use a Thai contents table with part and subtopic counts, Markdown heading levels and one complete spoken thought per bullet. Place data tables in Data/Script References/<script name>.md. Before delivery, audit the Thai script against references/editorial-rules.md, including terminology, no ครับ, source attribution and whether the ending answers the question. When rebuilding this skill, check each proposed change against that file and resolve contradictions before installing.
+
+Inputs: character, kit and traces, Eidolons, equipment and team comparisons, requested scope. Read the editorial rules and four-source index beside this prompt when used outside Codex.

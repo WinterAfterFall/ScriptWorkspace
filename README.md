@@ -14,7 +14,8 @@ ScriptWorkspace/
 ├─ Vocab/
 │  ├─ HSR/                        คลังศัพท์ + Kit ตัวละคร HSR
 │  └─ Wuwa/                       คลังศัพท์ + Kit ตัวละคร WuWa
-├─ Skill/                         Claude Code skills สำหรับเขียนสคริปต์ (ติดตั้งได้)
+├─ Skill/                         Claude Code skills สำหรับเขียนสคริปต์ (waf-script-*, ติดตั้งได้)
+├─ AGENTS.md                      คำสั่งให้ AI อ่าน waf-script-video-structure ทุกครั้งที่ทำสคริปต์
 ├─ WAF_HSR_Script_Prompt_Guide.md คู่มือ Prompt สำหรับเขียนสคริปต์คลิป HSR
 ├─ WAF_HSR_Kit_Summary_Guide.md   คู่มือ Prompt สำหรับสรุป Kit ตัวละคร HSR ไว้อ่านเอง
 ├─ WAF_WuWa_Kit_Summary_Guide.md  คู่มือ Prompt สำหรับสรุป Kit ตัวละคร WuWa ไว้อ่านเอง
@@ -94,7 +95,13 @@ ScriptWorkspace/
 
 ## Skill/
 
-เก็บ Skill ของ Claude Code ที่เกี่ยวกับการเขียนสคริปต์ ไว้ติดตั้งใหม่ได้ ตอนนี้มี `waf-script-guide-char-hsr` (เขียนสคริปต์ไกด์ตัวละคร HSR) วิธีติดตั้งอยู่ใน `Skill/README.md`
+เก็บ Skill ของ Claude Code ที่เกี่ยวกับการเขียนสคริปต์ ไว้ติดตั้งใหม่ได้ ชื่อขึ้นต้นด้วย `waf-script-` ทุกตัว ตอนนี้มี 3 ตัว
+
+* `waf-script-video-structure`: โครงคลิป WAF ทุกเกมทุกประเภท (`AGENTS.md` ที่ root บังคับให้อ่านตัวนี้ทุกครั้งที่ทำสคริปต์)
+* `waf-script-narration`: เกลาบทพูดให้เป็นเสียงเล่าแบบ WAF
+* `waf-script-guide-char-hsr`: เขียนหรือแก้สคริปต์ไกด์ตัวละคร HSR
+
+วิธีติดตั้งอยู่ใน `Skill/README.md`
 
 ---
 
