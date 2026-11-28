@@ -17,6 +17,8 @@ Mark the conversational sign-off “บ่นไปเรื่อย”. Signal
 
 ## Draft in English, deliver in Thai
 
+Use the waf-script-transitions skill for the final Thai connective pass on every script or excerpt.
+
 Leave the performance to WAF. Write for a poised Thai presenter addressing an audience in a suit: warm, assured and engaging, with clear everyday wording and measured rhythm. Earn attention through a specific observation, a well-framed question or a clean transition. Keep the hook inviting and the close courteous. Read aloud for both stiffness and overfamiliarity. Treat expressive wording from examples as optional, not a required performance. Use a question when it identifies the topic or a real uncertainty; omit staged excitement, reactions, emphasis cues and unnecessary audience prompts. Preserve connective phrasing and concrete explanations.
 
 Use semi-formal Thai presenter speech throughout the final reading script. Prefer complete action and target phrases: การโจมตีศัตรูที่ติดเครื่องหมาย for attacking a marked enemy, rather than การตีเป้า. Say ผู้สวมใส่ for the wearer. Preserve useful distinctions such as ศัตรูเป้าหมายหลัก versus ศัตรูที่อยู่ติดกัน, familiar game terminology, and a natural spoken rhythm.

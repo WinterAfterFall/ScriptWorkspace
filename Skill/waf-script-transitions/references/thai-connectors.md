@@ -1,0 +1,30 @@
+# Spoken transitions for WAF · คำเชื่อมอังกฤษ–ไทย
+
+อ่านท้ายประโยคเดิมต่อกับต้นประโยคใหม่โดยข้ามหัวข้อบนจอ แล้วเลือกคำตามสิ่งที่คนฟังต้องเข้าใจเพิ่ม ตัวอย่างต่อไปนี้เป็นถ้อยคำให้เลือกใช้ตามบริบท
+
+| Relationship / จังหวะ | English bridge | คำเชื่อมไทย | English working draft | ตัวอย่างบทพูดไทย |
+|---|---|---|---|---|
+| Definition / elaboration / เพิ่งเอ่ยชื่อกลไกและกำลังขยายความ | Here, X means…; which… | โดย…, ซึ่ง… | Garmentmaker prioritizes enemies marked with Seam Stitch. Here, Seam Stitch is the mark Aglaea applies when she attacks. | หุ่นจะเลือกศัตรูที่ติด Seam Stitch ก่อน โดย Seam Stitch เป็นเครื่องหมายที่ Aglaea แปะให้ศัตรูเมื่อโจมตี |
+| Another effect of the same action / ให้ผลอีกอย่างจากการกระทำเดิม | In addition to…; also… | นอกจาก…แล้ว…ยัง…, …ยัง…ด้วย | In addition to dealing extra damage, hitting a marked enemy also builds the puppet’s speed. | นอกจากดาเมจเสริมแล้ว การโจมตีศัตรูที่ติดเครื่องหมายยังเพิ่มสปีดให้หุ่นด้วย |
+| Another benefit in the same state / เพิ่มคุณสมบัติอีกข้อในสภาวะเดิม | While this lasts…; also… | นอกจากนี้…, ระหว่างนี้…ด้วย | Aglaea acts immediately when she enters this state. While it lasts, the puppet also gains crowd-control immunity. | เมื่อเข้าสู่ร่างเสริมพลัง Aglaea จะได้แอคชั่นทันที ระหว่างนี้หุ่นจะป้องกันดีบัฟควบคุมด้วย |
+| Added upgrade effect / เพิ่มผลของ Eidolon บนกลไกเดิม | And with E1…; E1 also… | และถ้ามี…ด้วย, เมื่อมี…เพิ่มเข้ามา | Attacking a marked enemy deals extra damage. And with E1, that enemy also takes 15% more damage. | ศัตรูที่ติดเครื่องหมายจะได้รับดาเมจเสริม และถ้ามี E1 ด้วย ศัตรูตัวนั้นจะรับดาเมจเพิ่มขึ้นอีก 15% |
+| Changed cap or condition / เงื่อนไขใหม่มาเปลี่ยนผลหรือเพดานเดิม | But with…; if instead… | แต่ถ้า…, แต่สำหรับกรณีที่… | The puppet can stack speed six times, but with E4 the cap rises to seven. | หุ่นสะสมสปีดได้หกชั้น แต่ถ้าเป็น E4 เพดานจะเพิ่มเป็นเจ็ดชั้น |
+| Shift between recipients / เปรียบเทียบผลที่คนละฝ่ายได้รับ | …while…; as for… | ส่วน…, ขณะที่… | The puppet gains 55 flat speed per stack, while Aglaea gains 15% per stack during her ultimate state. | หุ่นได้สปีดชั้นละ 55 หน่วย ส่วน Aglaea ได้สปีดชั้นละ 15% เมื่ออยู่ในร่างเสริมพลัง |
+| Trigger or sequence / ผลเกิดหลังเหตุการณ์หนึ่ง | Once…; when…; then… | เมื่อ…แล้ว…, พอ…ก็…, จากนั้น… | Once Aglaea has accumulated 350 Energy, she can use her ultimate. | เมื่อ Aglaea เก็บพลังงานครบ 350 หน่วย จะสามารถกดใช้ท่าไม้ตายได้ |
+| Explain a cause / อธิบายเหตุของข้อสังเกต | because…; the reason is… | เพราะ…, เนื่องจาก…, เหตุผลก็คือ… | An Energy Regeneration rope helps maintain the state because extending it requires another ultimate before the countdown acts. | เชือกฟื้นฟูพลังงานมีผลกับการรักษาร่าง เพราะการต่อเวลาต้องกดท่าไม้ตายให้ทันก่อนถึงเทิร์นของ Count down |
+| Draw a consequence / ไล่จากเหตุที่รู้แล้วไปหาผล | so…; as a result… | จึง…, ทำให้…, เพราะฉะนั้น… | Using the ultimate again resets the countdown, so the puppet can keep attacking with its existing stacks. | เมื่อกดท่าไม้ตายซ้ำ เวลาของ Count down จะเริ่มใหม่ หุ่นจึงอยู่โจมตีต่อพร้อมสแต็กเดิมได้ |
+| Interpret a number / ย่อสูตรหรือตัวเลขให้เห็นความหมาย | in total…; that comes to… | รวมแล้ว…, หรือก็คือ…, เท่ากับว่า… | The puppet gains 55 speed per stack, up to six stacks. That comes to 330 extra speed. | หุ่นได้สปีดชั้นละ 55 หน่วย สะสมได้หกชั้น รวมแล้วเป็นสปีดเพิ่ม 330 หน่วย |
+| Qualify a claim / ใส่ข้อจำกัดหรือข้อยกเว้น | however…; with one limit… | เพียงแต่…, อย่างไรก็ตาม…, ยกเว้นกรณีที่… | The puppet can retain speed stacks when resummoned, with one limit: it can carry over at most one stack. | เรียกหุ่นกลับมาแล้วเก็บสแต็กเดิมไว้ได้ เพียงแต่เก็บได้สูงสุดหนึ่งชั้น |
+| Give an example / ยกตัวอย่างกฎที่เพิ่งอธิบาย | for example…; suppose… | เช่น…, สมมุติว่า…, ยกตัวอย่างเช่น… | The mark moves to the latest target. Suppose an add is marked: attacking the boss moves the mark to the boss. | เครื่องหมายจะย้ายตามเป้าหมายล่าสุด สมมุติว่าเครื่องหมายอยู่บนลูกน้อง พอ Aglaea โจมตีบอส เครื่องหมายก็จะย้ายไปอยู่บนบอส |
+| Compare two choices / เทียบสองทางเลือกในฉากเดียว | if… but if…; conversely… | ถ้า… แต่ถ้า…, ในทางกลับกัน… | If the ultimate is ready in time, the puppet stays. But if the countdown acts first, the puppet disappears. | ถ้ากดท่าไม้ตายทัน หุ่นจะอยู่ต่อ แต่ถ้าถึงเทิร์นของ Count down ก่อน หุ่นจะสลาย |
+| Open a new topic / ขึ้นหัวข้อใหม่จริงๆ | turning to…; next, let’s look at… | มาดู…กันบ้าง, ส่วนเรื่อง…, สำหรับ… | Turning to Light Cones, the signature cone increases Aglaea’s base speed by 12. | มาดูไลท์โคนกันบ้าง ใบประจำตัวเพิ่มสปีดพื้นฐานให้ Aglaea 12 หน่วย |
+| Resume a prior point / กลับเข้าประเด็นที่พักไว้ | back to…; returning to… | ทีนี้กลับมาที่…, อย่างที่พูดไว้ตอน… | Back to ultimate timing: now that we know what the stacks do, how can we keep them? | ทีนี้กลับมาที่จังหวะกดท่าไม้ตาย พอรู้แล้วว่าสแต็กมีผลอะไรบ้าง เราก็มาดูว่าจะรักษาสแต็กเดิมไว้ได้อย่างไร |
+| Guide a long list / ไล่หลายข้อที่ต้องอธิบายยาว | first…; second…; finally… | อย่างแรก…, อย่างที่สอง…, และสุดท้าย… | Watch two moments in a fight. First, choose the puppet’s target. Second, check the queue when Energy is nearly full. | เวลาเล่นให้ดูสองจังหวะ อย่างแรกคือตอนเลือกเป้าหมายให้หุ่น อย่างที่สองคือตอนพลังงานใกล้เต็ม |
+| Conclude with a condition / ปิดด้วยคำตัดสินตามเงื่อนไข | so if…; ultimately… | สรุปแล้ว…, ดังนั้นถ้า…, ด้วยเหตุนี้… | So if two sets deal similar damage, choose the one with substats that suit the character better. | ดังนั้นถ้าสองเซ็ตให้ดาเมจใกล้กัน ให้เลือกเซ็ตที่มีค่ารองเหมาะกับตัวละครมากกว่า |
+
+## รอยต่อที่มักอ่านสะดุด
+
+- “สำหรับตัวหุ่นเอง” ระบุว่าพูดถึงใคร ถ้าประโยคก่อนพูดถึงผลของเครื่องหมายแล้วจะเล่าผลเพิ่ม ให้เชื่อมผ่านการกระทำเดิมว่า “นอกจากดาเมจเสริมแล้ว การโจมตีศัตรูที่ติดเครื่องหมายยัง…”
+- “ถ้ามี E1” ใช้เปิดเงื่อนไขเดี่ยวได้ เมื่อเพิ่งจบผลพื้นฐาน ให้ลองอ่าน “และถ้ามี E1 ด้วย…” ถ้ากำลังเปลี่ยนจากเพดานเดิมไปเพดานใหม่ จึงเลือก “แต่ถ้าเป็น E4…”
+- “อย่างไรก็ตาม” ทำให้คนฟังรอข้อจำกัด หากจะบอกประโยชน์อีกอย่าง ให้ใช้ “นอกจากนี้” หรือพาคำนามเดิมขึ้นต้นแล้วตามด้วย “ยัง…ด้วย”
+- เมื่อประโยคแรกใช้ “โดย” ไปแล้ว เช่น “หุ่นจะโจมตีโดยเลือกเป้าที่ติดเครื่องหมายก่อน” ให้ย้ายคำเชื่อมไปไว้ตรงที่ต้องนิยาม เช่น “หุ่นจะเลือกโจมตีศัตรูที่ติด Seam Stitch ก่อน โดย Seam Stitch เป็น…”
