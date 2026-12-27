@@ -14,7 +14,7 @@ ScriptWorkspace/
 ├─ Vocab/
 │  ├─ HSR/                        คลังศัพท์ + Kit ตัวละคร HSR
 │  └─ Wuwa/                       คลังศัพท์ + Kit ตัวละคร WuWa
-├─ Skill/                         Claude Code skills สำหรับเขียนสคริปต์ (waf-script-*, ติดตั้งได้)
+├─ Skill/                         Claude Code skills สำหรับเขียนสคริปต์ (waf-script-*) ตัดเสียงพูด (resolve-voice-edit) และตั้งโปรเจกต์ตัดต่อ (resolve-project-setup, resolve-guide-presentation)
 ├─ AGENTS.md                      คำสั่งให้ AI อ่าน waf-script-video-structure ทุกครั้งที่ทำสคริปต์
 ├─ WAF_HSR_Script_Prompt_Guide.md คู่มือ Prompt สำหรับเขียนสคริปต์คลิป HSR
 ├─ WAF_HSR_Kit_Summary_Guide.md   คู่มือ Prompt สำหรับสรุป Kit ตัวละคร HSR ไว้อ่านเอง
@@ -95,11 +95,15 @@ ScriptWorkspace/
 
 ## Skill/
 
-เก็บ Skill ของ Claude Code ที่เกี่ยวกับการเขียนสคริปต์ ไว้ติดตั้งใหม่ได้ ชื่อขึ้นต้นด้วย `waf-script-` ทุกตัว ตอนนี้มี 3 ตัว
+เก็บ Skill ของ Claude Code ที่เกี่ยวกับการเขียนสคริปต์และตัดเสียงพูด ไว้ติดตั้งใหม่ได้ ตอนนี้มี 5 ตัว
 
 * `waf-script-video-structure`: โครงคลิป WAF ทุกเกมทุกประเภท (`AGENTS.md` ที่ root บังคับให้อ่านตัวนี้ทุกครั้งที่ทำสคริปต์)
 * `waf-script-narration`: เกลาบทพูดให้เป็นเสียงเล่าแบบ WAF
 * `waf-script-guide-char-hsr`: เขียนหรือแก้สคริปต์ไกด์ตัวละคร HSR
+* `waf-script-transitions`: เกลาคำเชื่อมในบทพูดไทย
+* `resolve-voice-edit`: ตัดและแต่งเสียงพูดที่อัดแล้วใน DaVinci Resolve (โปรเจกต์ Script Edit) จนได้ไฟล์เดียวพร้อมจุดตัดแบ่ง
+* `resolve-project-setup`: ตั้งโปรเจกต์ตัดต่อหลังวางคลิป แบ่งหัวข้อ ใส่ทรานซิชันพร้อมเสียง เพลงพื้นหลัง และ end scene
+* `resolve-guide-presentation`: วิธีนำเสนอบนจอของแต่ละหัวข้อในคลิปไกด์ (ฉบับร่าง ยังไม่สมบูรณ์)
 
 วิธีติดตั้งอยู่ใน `Skill/README.md`
 

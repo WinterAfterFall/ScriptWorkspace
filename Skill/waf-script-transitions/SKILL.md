@@ -14,6 +14,8 @@ Prefer an explicit bridge whenever it seems about as likely to help as not, or s
 3. Read the joined passage without looking at the layout. If the connection is still ambiguous, change the bridge. If a connector implies a contrast, cause or sequence unsupported by the source, use a truthful bridge or keep a natural pause.
 4. Listen for crowded repetitions, especially across neighboring bullets. Roughly four or five intervening connectors is a useful ear check, not a counter. Preserve a repeated construction when it makes two cases easier to compare.
 
+Prefer the bridges WAF uses himself, listed in [creator-voice.md](../waf-script-narration/references/creator-voice.md). A bridge that looks back (นอกจาก…, ไม่ได้มีแค่…, อย่างที่บอก…) needs an earlier spoken line to point to; if there is none, choose another.
+
 Before delivery, hide the headings and read each handoff as a listener. At a change of item, the listener must be able to name the new item from the spoken words. For example, after discussing one Light Cone, open the next with “ส่วน Geniuses’ Greetings…” if its name would otherwise appear only in the heading. Within the same item, a short reference such as “เครื่องหมายนี้” works when the preceding spoken clause identifies it unambiguously.
 
 If a passage moves from mechanic A to B and back to A, check whether the second A completes the first explanation. If it does, bring them together before choosing a bridge. After moving or merging clauses, check who triggers each effect against the source, including cases where either of two actors can trigger it.

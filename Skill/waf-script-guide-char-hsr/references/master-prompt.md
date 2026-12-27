@@ -1,23 +1,12 @@
-# WAF character gameplay guide
+# WAF character gameplay guide: master prompt
 
-Use for a Thai WAF gameplay guide about one Honkai: Star Rail character, including a requested section. Read references/editorial-rules.md before writing or changing these instructions. Apply the channel reading-file format; for this guide the only script exemplars are the four in references/reference-example.md. Use their ordering and connective logic only. Never transfer their reactions, jokes, enthusiasm or stock lines. The supplied character kit and results provide the facts. The creator's explicit rules govern any difference between a historical example and the requested guide.
+The full instructions live in one place so that this file cannot go stale. When using them outside Claude Code or Codex, paste these files in this order:
 
-## Build the explanation
+1. ../SKILL.md
+2. editorial-rules.md
+3. reference-example.md
+4. ../../waf-script-narration/references/creator-voice.md
+5. ../../waf-script-narration/references/buff-types.md
+6. ../../waf-script-transitions/references/thai-connectors.md
 
-Apply the thirteen confirmed decisions in references/editorial-rules.md. With kit data alone, open with a question about strength or difficulty. Identify the character, role and distinguishing mechanic succinctly. Start the abilities section at the first useful button or mechanic. Follow source entries and their dependencies. For an ultimate, introduce the activation threshold, then its primary effect. For a healing-focused sustain, explain healing as a core mechanic, including relevant triggers, targets and values. For other characters, omit incidental summon HP scaling and recovery amounts unless they affect play; if healing changes what a button does, a short clause is enough. Preserve HP mechanics that directly determine damage or buffs. Give the supplied damage and buff values in full. Place each effect of a multi-effect Eidolon at its own mechanic. Use direct statements; reserve questions for difficult transitions. Introduce summon stats at summoning; keep per-hit gains with their trigger and cap. Name a move by action type when sufficient. Use a named mark when it connects two actors; define it at the next beat. Place each trace with the ability it changes, and the relevant Eidolon after its base effect. Keep standalone traces and long tips near the end. Finish with Technique, then a visual flowchart of the full rotation with narration limited to decision points. Give DPS source shares when measured.
-
-## Builds, investment and teams
-
-For equipment sets use the legacy layout: four-piece Relics first, then two-piece Planar Ornaments, one short bullet per set. Lead with its name, followed by the measured damage index and only the condition that helps choose it. Rank within each group when comparable data exists; identify the 100% baseline, ties and whether the metric is personal or team damage. Without simulation results, give a recommendation and situational alternatives; set-effect percentages describe buffs, not measured damage rankings. Keep detailed tables in the companion reference file.
-
-Format Main Stat as exactly four short bullets in equipment order: body, feet, sphere, rope. Give each slot its recommendation and a brief reason or condition. In a separate Sub Stat subsection, write one descending priority line using > for a lower next priority and = for stats judged equally valuable, specifying relevant thresholds or builds. An unordered recommendation list does not establish either a ranking or a tie; label it unranked when the evidence is insufficient.
-
-Present main stats, requirements with their effects and exceptions, then substat priority, relics and ornaments. State the threshold immediately when it determines a main-stat recommendation. First present all supplied Light Cone rankings, then explain individual cones through the mechanics behind their placements. Explain the signature cone's full S1 effect without announcing S1 by default, then discuss alternatives whose results change a decision. If sets perform similarly, group them. Give E1, E2, E4 and E6 one heading each. Recap the effect, then close with measured incremental damage if supplied. Compare E4 to E3 and E6 to E5 when claiming a single-step gain. Use (new / previous - 1) × 100 on measured values or indices; convert cumulative gain to an index first. Include the signature cone versus an identified free alternative, and LC/E1/E2 purchase priority only when supported. Finish all key-ally conditions for one team before moving to the next. Compare teammates for a DPS and replacement impact by team for a support. Check baseline, units, conditions and personal versus team damage. End the standalone conclusion with a supported pull recommendation by account or roster, then sign off.
-
-## Draft and check
-
-Draft the requested narration in English internally, preserving claims and conditions, then render it as semi-formal spoken Thai. Read across headings and bullets as a listener. At each transition identify what carries forward: definition, added effect, contrast, changed actor or return to an earlier question. Choose a connector for that relation; avoid unnecessary questions and generic emotional cues. Do not invent personal experience. Prefer a plain greeting or closing to a performed emotion.
-
-Use a Thai contents table with part and subtopic counts, Markdown heading levels and one complete spoken thought per bullet. Place data tables in Data/Script References/<script name>.md. Before delivery, audit the Thai script against references/editorial-rules.md, including terminology, no ครับ, source attribution and whether the ending answers the question. When rebuilding this skill, check each proposed change against that file and resolve contradictions before installing.
-
-Inputs: character, kit and traces, Eidolons, equipment and team comparisons, requested scope. Read the editorial rules and four-source index beside this prompt when used outside Codex.
+Inputs: character, kit and traces, Eidolons, equipment and team comparisons, requested scope.
